@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Vision benchmark</string>
+    <string name="pick_model">Pick a model to check and time it.</string>
+</resources>

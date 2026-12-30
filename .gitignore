@@ -1,0 +1,29 @@
+# Models and data are recreated by scripts, never committed
+/data/
+/models/
+*.pt
+*.pth
+*.tflite
+*.pte
+*.onnx
+*.onnx.data
+*.gguf
+*.litertlm
+*.safetensors
+# Secrets
+.env*
+local.properties
+*.jks
+*.keystore
+# Build output
+.venv/
+__pycache__/
+.gradle/
+.kotlin/
+build/
+.idea/
+.cxx/
+.DS_Store
+.claude/
+# Test photos come from a third-party dataset; python/evaluate.py recreates them
+/vision-app/src/main/assets/

@@ -1,0 +1,5457 @@
+{
+ "phone": {
+  "model": "SM-S948B",
+  "android": "17",
+  "chip": "SM8850"
+ },
+ "threads": "-t 4 -C 0xf0 --cpu-strict 1",
+ "versions": {
+  "Q8_0": {
+   "file_mb": 291.6,
+   "prompt_tps": 3028.2,
+   "answer_tps": 203.0,
+   "peak_memory_mb": 602,
+   "replies": [
+    {
+     "text": "I just adopted a tiny kitten",
+     "reply": "👶🏡💖"
+    },
+    {
+     "text": "We missed the last train home",
+     "reply": "⏰🚂💨"
+    },
+    {
+     "text": "Pizza night with my best friends",
+     "reply": "🍕💖👯"
+    },
+    {
+     "text": "My phone battery died again",
+     "reply": "📱🔋📉"
+    },
+    {
+     "text": "Snow day, no school!",
+     "reply": "❄☃️"
+    },
+    {
+     "text": "She said yes to the wedding",
+     "reply": "💍💖"
+    },
+    {
+     "text": "I have a job interview tomorrow",
+     "reply": "💼💼"
+    },
+    {
+     "text": "The baby finally fell asleep",
+     "reply": "👶😴"
+    },
+    {
+     "text": "Our flight got delayed by five hours",
+     "reply": "⏰😠💨"
+    },
+    {
+     "text": "Grandma's apple pie is the best",
+     "reply": "🍎🥧💖"
+    },
+    {
+     "text": "I passed my driving test",
+     "reply": "✅🚗💨"
+    },
+    {
+     "text": "It rained on our picnic",
+     "reply": "🧺😂"
+    },
+    {
+     "text": "Learning to play the guitar",
+     "reply": "🎸🎶🎵"
+    },
+    {
+     "text": "The gym was packed this morning",
+     "reply": "💪🏋️"
+    },
+    {
+     "text": "We found a hidden beach",
+     "reply": "🌊🤫💎"
+    },
+    {
+     "text": "I burned the toast",
+     "reply": "🔥🍞"
+    },
+    {
+     "text": "Movie marathon under a blanket",
+     "reply": "🍿🎬"
+    },
+    {
+     "text": "My team lost in the final minute",
+     "reply": "⏳⏳⏳⏳"
+    },
+    {
+     "text": "Planting tomatoes in the garden",
+     "reply": "🌱🍅"
+    },
+    {
+     "text": "Happy new year, everyone!",
+     "reply": "🎉🥳"
+    }
+   ],
+   "heat": {
+    "cpu_build": "android_armv9.2_2",
+    "first_minute_tps": 199.0,
+    "last_minute_tps": 158.4,
+    "log": [
+     {
+      "seconds": 1,
+      "answer_tps": 200.6,
+      "battery_c": 31.7
+     },
+     {
+      "seconds": 2,
+      "answer_tps": 200.2,
+      "battery_c": 31.7
+     },
+     {
+      "seconds": 3,
+      "answer_tps": 198.4,
+      "battery_c": 31.7
+     },
+     {
+      "seconds": 4,
+      "answer_tps": 199.8,
+      "battery_c": 31.7
+     },
+     {
+      "seconds": 6,
+      "answer_tps": 199.4,
+      "battery_c": 31.7
+     },
+     {
+      "seconds": 7,
+      "answer_tps": 200.4,
+      "battery_c": 31.7
+     },
+     {
+      "seconds": 8,
+      "answer_tps": 199.7,
+      "battery_c": 31.7
+     },
+     {
+      "seconds": 9,
+      "answer_tps": 199.2,
+      "battery_c": 32.2
+     },
+     {
+      "seconds": 10,
+      "answer_tps": 200.3,
+      "battery_c": 32.2
+     },
+     {
+      "seconds": 11,
+      "answer_tps": 199.4,
+      "battery_c": 32.2
+     },
+     {
+      "seconds": 12,
+      "answer_tps": 199.7,
+      "battery_c": 32.2
+     },
+     {
+      "seconds": 14,
+      "answer_tps": 198.9,
+      "battery_c": 32.2
+     },
+     {
+      "seconds": 15,
+      "answer_tps": 197.5,
+      "battery_c": 32.2
+     },
+     {
+      "seconds": 16,
+      "answer_tps": 200.5,
+      "battery_c": 32.2
+     },
+     {
+      "seconds": 17,
+      "answer_tps": 199.5,
+      "battery_c": 32.2
+     },
+     {
+      "seconds": 18,
+      "answer_tps": 200.4,
+      "battery_c": 32.2
+     },
+     {
+      "seconds": 19,
+      "answer_tps": 196.2,
+      "battery_c": 32.6
+     },
+     {
+      "seconds": 20,
+      "answer_tps": 196.3,
+      "battery_c": 32.6
+     },
+     {
+      "seconds": 21,
+      "answer_tps": 199.4,
+      "battery_c": 32.6
+     },
+     {
+      "seconds": 23,
+      "answer_tps": 199.6,
+      "battery_c": 32.6
+     },
+     {
+      "seconds": 24,
+      "answer_tps": 197.9,
+      "battery_c": 32.6
+     },
+     {
+      "seconds": 25,
+      "answer_tps": 199.9,
+      "battery_c": 32.6
+     },
+     {
+      "seconds": 26,
+      "answer_tps": 199.9,
+      "battery_c": 32.6
+     },
+     {
+      "seconds": 27,
+      "answer_tps": 199.9,
+      "battery_c": 32.6
+     },
+     {
+      "seconds": 28,
+      "answer_tps": 197.9,
+      "battery_c": 32.6
+     },
+     {
+      "seconds": 29,
+      "answer_tps": 198.6,
+      "battery_c": 33.0
+     },
+     {
+      "seconds": 31,
+      "answer_tps": 198.5,
+      "battery_c": 33.0
+     },
+     {
+      "seconds": 32,
+      "answer_tps": 199.1,
+      "battery_c": 33.0
+     },
+     {
+      "seconds": 33,
+      "answer_tps": 199.3,
+      "battery_c": 33.0
+     },
+     {
+      "seconds": 34,
+      "answer_tps": 198.8,
+      "battery_c": 33.0
+     },
+     {
+      "seconds": 35,
+      "answer_tps": 198.2,
+      "battery_c": 33.0
+     },
+     {
+      "seconds": 36,
+      "answer_tps": 200.2,
+      "battery_c": 33.0
+     },
+     {
+      "seconds": 37,
+      "answer_tps": 200.3,
+      "battery_c": 33.0
+     },
+     {
+      "seconds": 39,
+      "answer_tps": 200.1,
+      "battery_c": 33.0
+     },
+     {
+      "seconds": 40,
+      "answer_tps": 199.6,
+      "battery_c": 33.3
+     },
+     {
+      "seconds": 41,
+      "answer_tps": 198.9,
+      "battery_c": 33.3
+     },
+     {
+      "seconds": 42,
+      "answer_tps": 200.0,
+      "battery_c": 33.3
+     },
+     {
+      "seconds": 43,
+      "answer_tps": 199.3,
+      "battery_c": 33.3
+     },
+     {
+      "seconds": 44,
+      "answer_tps": 198.7,
+      "battery_c": 33.3
+     },
+     {
+      "seconds": 45,
+      "answer_tps": 199.5,
+      "battery_c": 33.3
+     },
+     {
+      "seconds": 46,
+      "answer_tps": 200.3,
+      "battery_c": 33.3
+     },
+     {
+      "seconds": 48,
+      "answer_tps": 199.7,
+      "battery_c": 33.3
+     },
+     {
+      "seconds": 49,
+      "answer_tps": 199.6,
+      "battery_c": 33.3
+     },
+     {
+      "seconds": 50,
+      "answer_tps": 199.1,
+      "battery_c": 33.6
+     },
+     {
+      "seconds": 51,
+      "answer_tps": 198.3,
+      "battery_c": 33.6
+     },
+     {
+      "seconds": 52,
+      "answer_tps": 199.1,
+      "battery_c": 33.6
+     },
+     {
+      "seconds": 53,
+      "answer_tps": 199.3,
+      "battery_c": 33.6
+     },
+     {
+      "seconds": 54,
+      "answer_tps": 195.9,
+      "battery_c": 33.6
+     },
+     {
+      "seconds": 56,
+      "answer_tps": 189.2,
+      "battery_c": 33.6
+     },
+     {
+      "seconds": 57,
+      "answer_tps": 198.8,
+      "battery_c": 33.6
+     },
+     {
+      "seconds": 58,
+      "answer_tps": 198.4,
+      "battery_c": 33.6
+     },
+     {
+      "seconds": 59,
+      "answer_tps": 198.1,
+      "battery_c": 33.6
+     },
+     {
+      "seconds": 60,
+      "answer_tps": 199.0,
+      "battery_c": 33.9
+     },
+     {
+      "seconds": 61,
+      "answer_tps": 198.4,
+      "battery_c": 33.9
+     },
+     {
+      "seconds": 62,
+      "answer_tps": 199.5,
+      "battery_c": 33.9
+     },
+     {
+      "seconds": 64,
+      "answer_tps": 194.7,
+      "battery_c": 33.9
+     },
+     {
+      "seconds": 65,
+      "answer_tps": 199.3,
+      "battery_c": 33.9
+     },
+     {
+      "seconds": 66,
+      "answer_tps": 196.3,
+      "battery_c": 33.9
+     },
+     {
+      "seconds": 67,
+      "answer_tps": 198.8,
+      "battery_c": 33.9
+     },
+     {
+      "seconds": 68,
+      "answer_tps": 199.6,
+      "battery_c": 33.9
+     },
+     {
+      "seconds": 69,
+      "answer_tps": 199.6,
+      "battery_c": 33.9
+     },
+     {
+      "seconds": 70,
+      "answer_tps": 199.7,
+      "battery_c": 34.1
+     },
+     {
+      "seconds": 72,
+      "answer_tps": 198.8,
+      "battery_c": 34.1
+     },
+     {
+      "seconds": 73,
+      "answer_tps": 198.7,
+      "battery_c": 34.1
+     },
+     {
+      "seconds": 74,
+      "answer_tps": 200.2,
+      "battery_c": 34.1
+     },
+     {
+      "seconds": 75,
+      "answer_tps": 198.7,
+      "battery_c": 34.1
+     },
+     {
+      "seconds": 76,
+      "answer_tps": 198.7,
+      "battery_c": 34.1
+     },
+     {
+      "seconds": 77,
+      "answer_tps": 199.3,
+      "battery_c": 34.1
+     },
+     {
+      "seconds": 78,
+      "answer_tps": 195.5,
+      "battery_c": 34.1
+     },
+     {
+      "seconds": 80,
+      "answer_tps": 199.6,
+      "battery_c": 34.1
+     },
+     {
+      "seconds": 81,
+      "answer_tps": 174.9,
+      "battery_c": 34.3
+     },
+     {
+      "seconds": 82,
+      "answer_tps": 199.2,
+      "battery_c": 34.3
+     },
+     {
+      "seconds": 83,
+      "answer_tps": 199.3,
+      "battery_c": 34.3
+     },
+     {
+      "seconds": 84,
+      "answer_tps": 199.5,
+      "battery_c": 34.3
+     },
+     {
+      "seconds": 85,
+      "answer_tps": 198.5,
+      "battery_c": 34.3
+     },
+     {
+      "seconds": 86,
+      "answer_tps": 198.3,
+      "battery_c": 34.3
+     },
+     {
+      "seconds": 88,
+      "answer_tps": 199.2,
+      "battery_c": 34.3
+     },
+     {
+      "seconds": 89,
+      "answer_tps": 166.3,
+      "battery_c": 34.3
+     },
+     {
+      "seconds": 90,
+      "answer_tps": 167.5,
+      "battery_c": 34.3
+     },
+     {
+      "seconds": 91,
+      "answer_tps": 198.5,
+      "battery_c": 34.5
+     },
+     {
+      "seconds": 92,
+      "answer_tps": 165.9,
+      "battery_c": 34.5
+     },
+     {
+      "seconds": 93,
+      "answer_tps": 166.8,
+      "battery_c": 34.5
+     },
+     {
+      "seconds": 94,
+      "answer_tps": 167.9,
+      "battery_c": 34.5
+     },
+     {
+      "seconds": 96,
+      "answer_tps": 166.6,
+      "battery_c": 34.5
+     },
+     {
+      "seconds": 97,
+      "answer_tps": 167.3,
+      "battery_c": 34.5
+     },
+     {
+      "seconds": 98,
+      "answer_tps": 167.0,
+      "battery_c": 34.5
+     },
+     {
+      "seconds": 99,
+      "answer_tps": 165.5,
+      "battery_c": 34.5
+     },
+     {
+      "seconds": 100,
+      "answer_tps": 167.1,
+      "battery_c": 34.5
+     },
+     {
+      "seconds": 101,
+      "answer_tps": 167.0,
+      "battery_c": 34.6
+     },
+     {
+      "seconds": 102,
+      "answer_tps": 192.3,
+      "battery_c": 34.6
+     },
+     {
+      "seconds": 103,
+      "answer_tps": 167.0,
+      "battery_c": 34.6
+     },
+     {
+      "seconds": 105,
+      "answer_tps": 167.1,
+      "battery_c": 34.6
+     },
+     {
+      "seconds": 106,
+      "answer_tps": 166.9,
+      "battery_c": 34.6
+     },
+     {
+      "seconds": 107,
+      "answer_tps": 166.7,
+      "battery_c": 34.6
+     },
+     {
+      "seconds": 108,
+      "answer_tps": 167.2,
+      "battery_c": 34.6
+     },
+     {
+      "seconds": 109,
+      "answer_tps": 165.5,
+      "battery_c": 34.6
+     },
+     {
+      "seconds": 110,
+      "answer_tps": 165.7,
+      "battery_c": 34.6
+     },
+     {
+      "seconds": 111,
+      "answer_tps": 197.1,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 113,
+      "answer_tps": 166.1,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 114,
+      "answer_tps": 165.5,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 115,
+      "answer_tps": 168.0,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 116,
+      "answer_tps": 166.9,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 117,
+      "answer_tps": 167.0,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 118,
+      "answer_tps": 167.3,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 119,
+      "answer_tps": 168.2,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 121,
+      "answer_tps": 168.3,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 122,
+      "answer_tps": 166.3,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 123,
+      "answer_tps": 165.3,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 124,
+      "answer_tps": 167.1,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 125,
+      "answer_tps": 168.0,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 126,
+      "answer_tps": 169.6,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 127,
+      "answer_tps": 166.5,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 129,
+      "answer_tps": 166.5,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 130,
+      "answer_tps": 167.3,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 131,
+      "answer_tps": 167.9,
+      "battery_c": 34.7
+     },
+     {
+      "seconds": 132,
+      "answer_tps": 168.4,
+      "battery_c": 34.8
+     },
+     {
+      "seconds": 133,
+      "answer_tps": 182.8,
+      "battery_c": 34.8
+     },
+     {
+      "seconds": 134,
+      "answer_tps": 190.3,
+      "battery_c": 34.8
+     },
+     {
+      "seconds": 135,
+      "answer_tps": 167.8,
+      "battery_c": 34.8
+     },
+     {
+      "seconds": 136,
+      "answer_tps": 168.0,
+      "battery_c": 34.8
+     },
+     {
+      "seconds": 138,
+      "answer_tps": 174.3,
+      "battery_c": 34.8
+     },
+     {
+      "seconds": 139,
+      "answer_tps": 194.0,
+      "battery_c": 34.8
+     },
+     {
+      "seconds": 140,
+      "answer_tps": 172.1,
+      "battery_c": 34.8
+     },
+     {
+      "seconds": 141,
+      "answer_tps": 190.5,
+      "battery_c": 34.8
+     },
+     {
+      "seconds": 142,
+      "answer_tps": 192.1,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 143,
+      "answer_tps": 183.6,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 144,
+      "answer_tps": 166.8,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 145,
+      "answer_tps": 167.6,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 147,
+      "answer_tps": 166.9,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 148,
+      "answer_tps": 190.8,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 149,
+      "answer_tps": 167.0,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 150,
+      "answer_tps": 167.3,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 151,
+      "answer_tps": 166.2,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 152,
+      "answer_tps": 166.8,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 153,
+      "answer_tps": 166.7,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 155,
+      "answer_tps": 166.5,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 156,
+      "answer_tps": 165.3,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 157,
+      "answer_tps": 166.4,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 158,
+      "answer_tps": 183.0,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 159,
+      "answer_tps": 165.2,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 160,
+      "answer_tps": 164.6,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 161,
+      "answer_tps": 186.0,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 163,
+      "answer_tps": 168.1,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 164,
+      "answer_tps": 166.3,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 165,
+      "answer_tps": 165.8,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 166,
+      "answer_tps": 165.5,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 167,
+      "answer_tps": 165.4,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 168,
+      "answer_tps": 165.9,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 169,
+      "answer_tps": 166.0,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 170,
+      "answer_tps": 162.4,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 172,
+      "answer_tps": 166.3,
+      "battery_c": 35.1
+     },
+     {
+      "seconds": 173,
+      "answer_tps": 166.3,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 174,
+      "answer_tps": 163.6,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 175,
+      "answer_tps": 166.0,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 176,
+      "answer_tps": 166.8,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 177,
+      "answer_tps": 165.6,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 178,
+      "answer_tps": 165.6,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 180,
+      "answer_tps": 165.5,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 181,
+      "answer_tps": 166.6,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 182,
+      "answer_tps": 166.2,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 183,
+      "answer_tps": 168.3,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 184,
+      "answer_tps": 165.2,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 185,
+      "answer_tps": 165.4,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 186,
+      "answer_tps": 165.9,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 188,
+      "answer_tps": 165.1,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 189,
+      "answer_tps": 164.8,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 190,
+      "answer_tps": 172.0,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 191,
+      "answer_tps": 165.7,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 192,
+      "answer_tps": 164.9,
+      "battery_c": 35.2
+     },
+     {
+      "seconds": 193,
+      "answer_tps": 165.1,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 194,
+      "answer_tps": 165.1,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 195,
+      "answer_tps": 163.3,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 197,
+      "answer_tps": 164.7,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 198,
+      "answer_tps": 165.1,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 199,
+      "answer_tps": 177.5,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 200,
+      "answer_tps": 164.2,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 201,
+      "answer_tps": 166.2,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 202,
+      "answer_tps": 164.7,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 203,
+      "answer_tps": 163.7,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 205,
+      "answer_tps": 163.8,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 206,
+      "answer_tps": 164.7,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 207,
+      "answer_tps": 164.7,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 208,
+      "answer_tps": 183.4,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 209,
+      "answer_tps": 164.7,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 210,
+      "answer_tps": 165.1,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 211,
+      "answer_tps": 165.4,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 213,
+      "answer_tps": 164.9,
+      "battery_c": 35.3
+     },
+     {
+      "seconds": 214,
+      "answer_tps": 164.7,
+      "battery_c": 35.4
+     },
+     {
+      "seconds": 215,
+      "answer_tps": 164.4,
+      "battery_c": 35.4
+     },
+     {
+      "seconds": 216,
+      "answer_tps": 164.9,
+      "battery_c": 35.4
+     },
+     {
+      "seconds": 217,
+      "answer_tps": 171.2,
+      "battery_c": 35.4
+     },
+     {
+      "seconds": 218,
+      "answer_tps": 162.2,
+      "battery_c": 35.4
+     },
+     {
+      "seconds": 219,
+      "answer_tps": 163.0,
+      "battery_c": 35.4
+     },
+     {
+      "seconds": 221,
+      "answer_tps": 162.1,
+      "battery_c": 35.4
+     },
+     {
+      "seconds": 222,
+      "answer_tps": 163.4,
+      "battery_c": 35.4
+     },
+     {
+      "seconds": 223,
+      "answer_tps": 163.0,
+      "battery_c": 35.4
+     },
+     {
+      "seconds": 224,
+      "answer_tps": 162.0,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 225,
+      "answer_tps": 162.7,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 226,
+      "answer_tps": 162.8,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 227,
+      "answer_tps": 163.5,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 228,
+      "answer_tps": 162.9,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 230,
+      "answer_tps": 162.6,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 231,
+      "answer_tps": 163.2,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 232,
+      "answer_tps": 161.8,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 233,
+      "answer_tps": 161.2,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 234,
+      "answer_tps": 161.5,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 235,
+      "answer_tps": 181.4,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 236,
+      "answer_tps": 161.4,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 238,
+      "answer_tps": 160.9,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 239,
+      "answer_tps": 161.0,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 240,
+      "answer_tps": 160.2,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 241,
+      "answer_tps": 160.9,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 242,
+      "answer_tps": 161.8,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 243,
+      "answer_tps": 181.8,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 244,
+      "answer_tps": 161.8,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 246,
+      "answer_tps": 161.3,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 247,
+      "answer_tps": 161.0,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 248,
+      "answer_tps": 160.8,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 249,
+      "answer_tps": 160.6,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 250,
+      "answer_tps": 160.7,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 251,
+      "answer_tps": 160.7,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 252,
+      "answer_tps": 161.1,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 254,
+      "answer_tps": 161.3,
+      "battery_c": 35.5
+     },
+     {
+      "seconds": 255,
+      "answer_tps": 161.2,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 256,
+      "answer_tps": 161.2,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 257,
+      "answer_tps": 160.7,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 258,
+      "answer_tps": 179.1,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 259,
+      "answer_tps": 200.1,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 260,
+      "answer_tps": 203.7,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 261,
+      "answer_tps": 200.0,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 263,
+      "answer_tps": 183.5,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 264,
+      "answer_tps": 162.1,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 265,
+      "answer_tps": 161.9,
+      "battery_c": 35.8
+     },
+     {
+      "seconds": 266,
+      "answer_tps": 162.9,
+      "battery_c": 35.8
+     },
+     {
+      "seconds": 267,
+      "answer_tps": 162.6,
+      "battery_c": 35.8
+     },
+     {
+      "seconds": 268,
+      "answer_tps": 162.9,
+      "battery_c": 35.8
+     },
+     {
+      "seconds": 269,
+      "answer_tps": 162.2,
+      "battery_c": 35.8
+     },
+     {
+      "seconds": 270,
+      "answer_tps": 161.2,
+      "battery_c": 35.8
+     },
+     {
+      "seconds": 272,
+      "answer_tps": 159.8,
+      "battery_c": 35.8
+     },
+     {
+      "seconds": 273,
+      "answer_tps": 161.6,
+      "battery_c": 35.8
+     },
+     {
+      "seconds": 274,
+      "answer_tps": 160.2,
+      "battery_c": 35.8
+     },
+     {
+      "seconds": 275,
+      "answer_tps": 161.0,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 276,
+      "answer_tps": 161.0,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 277,
+      "answer_tps": 160.5,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 278,
+      "answer_tps": 160.8,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 280,
+      "answer_tps": 160.9,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 281,
+      "answer_tps": 157.7,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 282,
+      "answer_tps": 160.3,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 283,
+      "answer_tps": 160.5,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 284,
+      "answer_tps": 160.6,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 285,
+      "answer_tps": 160.9,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 286,
+      "answer_tps": 161.2,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 288,
+      "answer_tps": 161.0,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 289,
+      "answer_tps": 161.0,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 290,
+      "answer_tps": 186.7,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 291,
+      "answer_tps": 160.1,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 292,
+      "answer_tps": 161.0,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 293,
+      "answer_tps": 160.8,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 294,
+      "answer_tps": 161.4,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 295,
+      "answer_tps": 160.7,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 297,
+      "answer_tps": 160.8,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 298,
+      "answer_tps": 161.4,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 299,
+      "answer_tps": 188.9,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 300,
+      "answer_tps": 160.5,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 301,
+      "answer_tps": 160.9,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 302,
+      "answer_tps": 160.8,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 303,
+      "answer_tps": 165.6,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 305,
+      "answer_tps": 160.0,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 306,
+      "answer_tps": 161.4,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 307,
+      "answer_tps": 160.5,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 308,
+      "answer_tps": 160.9,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 309,
+      "answer_tps": 159.2,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 310,
+      "answer_tps": 160.9,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 311,
+      "answer_tps": 157.3,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 313,
+      "answer_tps": 174.9,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 314,
+      "answer_tps": 162.5,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 315,
+      "answer_tps": 160.4,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 316,
+      "answer_tps": 161.1,
+      "battery_c": 36.1
+     },
+     {
+      "seconds": 317,
+      "answer_tps": 159.8,
+      "battery_c": 36.1
+     },
+     {
+      "seconds": 318,
+      "answer_tps": 161.3,
+      "battery_c": 36.1
+     },
+     {
+      "seconds": 319,
+      "answer_tps": 160.7,
+      "battery_c": 36.1
+     },
+     {
+      "seconds": 320,
+      "answer_tps": 160.5,
+      "battery_c": 36.1
+     },
+     {
+      "seconds": 322,
+      "answer_tps": 160.7,
+      "battery_c": 36.1
+     },
+     {
+      "seconds": 323,
+      "answer_tps": 161.1,
+      "battery_c": 36.1
+     },
+     {
+      "seconds": 324,
+      "answer_tps": 161.3,
+      "battery_c": 36.1
+     },
+     {
+      "seconds": 325,
+      "answer_tps": 159.3,
+      "battery_c": 36.1
+     },
+     {
+      "seconds": 326,
+      "answer_tps": 161.8,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 327,
+      "answer_tps": 160.8,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 328,
+      "answer_tps": 161.9,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 330,
+      "answer_tps": 160.8,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 331,
+      "answer_tps": 161.4,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 332,
+      "answer_tps": 163.6,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 333,
+      "answer_tps": 161.4,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 334,
+      "answer_tps": 161.2,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 335,
+      "answer_tps": 160.2,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 336,
+      "answer_tps": 160.8,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 338,
+      "answer_tps": 160.6,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 339,
+      "answer_tps": 161.4,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 340,
+      "answer_tps": 158.6,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 341,
+      "answer_tps": 160.4,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 342,
+      "answer_tps": 160.4,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 343,
+      "answer_tps": 161.1,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 344,
+      "answer_tps": 161.4,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 346,
+      "answer_tps": 160.6,
+      "battery_c": 36.2
+     },
+     {
+      "seconds": 347,
+      "answer_tps": 160.6,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 348,
+      "answer_tps": 160.5,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 349,
+      "answer_tps": 161.5,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 350,
+      "answer_tps": 169.0,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 351,
+      "answer_tps": 157.7,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 352,
+      "answer_tps": 159.3,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 354,
+      "answer_tps": 160.7,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 355,
+      "answer_tps": 161.4,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 356,
+      "answer_tps": 160.9,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 357,
+      "answer_tps": 161.0,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 358,
+      "answer_tps": 160.5,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 359,
+      "answer_tps": 172.7,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 360,
+      "answer_tps": 161.2,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 361,
+      "answer_tps": 160.2,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 363,
+      "answer_tps": 181.2,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 364,
+      "answer_tps": 184.4,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 365,
+      "answer_tps": 161.0,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 366,
+      "answer_tps": 159.9,
+      "battery_c": 36.3
+     },
+     {
+      "seconds": 367,
+      "answer_tps": 160.2,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 368,
+      "answer_tps": 174.6,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 369,
+      "answer_tps": 161.6,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 371,
+      "answer_tps": 161.0,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 372,
+      "answer_tps": 160.3,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 373,
+      "answer_tps": 160.4,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 374,
+      "answer_tps": 161.2,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 375,
+      "answer_tps": 160.3,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 376,
+      "answer_tps": 160.1,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 377,
+      "answer_tps": 174.1,
+      "battery_c": 36.5
+     },
+     {
+      "seconds": 379,
+      "answer_tps": 160.9,
+      "battery_c": 36.5
+     },
+     {
+      "seconds": 380,
+      "answer_tps": 160.9,
+      "battery_c": 36.5
+     },
+     {
+      "seconds": 381,
+      "answer_tps": 161.3,
+      "battery_c": 36.5
+     },
+     {
+      "seconds": 382,
+      "answer_tps": 159.2,
+      "battery_c": 36.5
+     },
+     {
+      "seconds": 383,
+      "answer_tps": 160.6,
+      "battery_c": 36.5
+     },
+     {
+      "seconds": 384,
+      "answer_tps": 160.2,
+      "battery_c": 36.5
+     },
+     {
+      "seconds": 385,
+      "answer_tps": 161.2,
+      "battery_c": 36.5
+     },
+     {
+      "seconds": 386,
+      "answer_tps": 163.1,
+      "battery_c": 36.5
+     },
+     {
+      "seconds": 388,
+      "answer_tps": 160.8,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 389,
+      "answer_tps": 160.8,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 390,
+      "answer_tps": 161.2,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 391,
+      "answer_tps": 160.5,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 392,
+      "answer_tps": 161.2,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 393,
+      "answer_tps": 160.8,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 394,
+      "answer_tps": 161.6,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 396,
+      "answer_tps": 159.2,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 397,
+      "answer_tps": 160.9,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 398,
+      "answer_tps": 160.7,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 399,
+      "answer_tps": 158.4,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 400,
+      "answer_tps": 160.7,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 401,
+      "answer_tps": 161.2,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 402,
+      "answer_tps": 160.7,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 404,
+      "answer_tps": 160.1,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 405,
+      "answer_tps": 159.6,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 406,
+      "answer_tps": 161.2,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 407,
+      "answer_tps": 161.3,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 408,
+      "answer_tps": 160.2,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 409,
+      "answer_tps": 160.8,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 410,
+      "answer_tps": 161.4,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 412,
+      "answer_tps": 161.2,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 413,
+      "answer_tps": 160.8,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 414,
+      "answer_tps": 161.5,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 415,
+      "answer_tps": 160.9,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 416,
+      "answer_tps": 161.1,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 417,
+      "answer_tps": 160.9,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 418,
+      "answer_tps": 159.8,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 420,
+      "answer_tps": 160.3,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 421,
+      "answer_tps": 161.2,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 422,
+      "answer_tps": 161.2,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 423,
+      "answer_tps": 160.7,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 424,
+      "answer_tps": 160.9,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 425,
+      "answer_tps": 160.9,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 426,
+      "answer_tps": 161.2,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 428,
+      "answer_tps": 160.1,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 429,
+      "answer_tps": 160.4,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 430,
+      "answer_tps": 159.6,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 431,
+      "answer_tps": 161.4,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 432,
+      "answer_tps": 161.0,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 433,
+      "answer_tps": 178.2,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 434,
+      "answer_tps": 160.4,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 436,
+      "answer_tps": 160.8,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 437,
+      "answer_tps": 161.5,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 438,
+      "answer_tps": 161.0,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 439,
+      "answer_tps": 161.2,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 440,
+      "answer_tps": 160.7,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 441,
+      "answer_tps": 159.3,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 442,
+      "answer_tps": 161.4,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 443,
+      "answer_tps": 160.8,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 445,
+      "answer_tps": 159.4,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 446,
+      "answer_tps": 160.7,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 447,
+      "answer_tps": 161.0,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 448,
+      "answer_tps": 161.3,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 449,
+      "answer_tps": 160.7,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 450,
+      "answer_tps": 161.1,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 451,
+      "answer_tps": 161.2,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 453,
+      "answer_tps": 161.0,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 454,
+      "answer_tps": 161.2,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 455,
+      "answer_tps": 160.6,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 456,
+      "answer_tps": 160.9,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 457,
+      "answer_tps": 161.1,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 458,
+      "answer_tps": 141.0,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 460,
+      "answer_tps": 121.2,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 462,
+      "answer_tps": 157.7,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 463,
+      "answer_tps": 172.3,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 464,
+      "answer_tps": 163.4,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 465,
+      "answer_tps": 180.9,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 466,
+      "answer_tps": 179.4,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 467,
+      "answer_tps": 180.8,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 468,
+      "answer_tps": 158.7,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 469,
+      "answer_tps": 158.1,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 471,
+      "answer_tps": 159.4,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 472,
+      "answer_tps": 158.9,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 473,
+      "answer_tps": 158.1,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 474,
+      "answer_tps": 160.2,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 475,
+      "answer_tps": 158.5,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 476,
+      "answer_tps": 159.1,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 477,
+      "answer_tps": 159.1,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 479,
+      "answer_tps": 158.0,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 480,
+      "answer_tps": 159.2,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 481,
+      "answer_tps": 159.4,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 482,
+      "answer_tps": 159.3,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 483,
+      "answer_tps": 158.5,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 484,
+      "answer_tps": 158.7,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 485,
+      "answer_tps": 158.1,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 487,
+      "answer_tps": 159.5,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 488,
+      "answer_tps": 157.2,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 489,
+      "answer_tps": 160.6,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 490,
+      "answer_tps": 169.6,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 491,
+      "answer_tps": 160.7,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 492,
+      "answer_tps": 159.9,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 493,
+      "answer_tps": 158.8,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 494,
+      "answer_tps": 156.1,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 496,
+      "answer_tps": 158.3,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 497,
+      "answer_tps": 169.3,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 498,
+      "answer_tps": 158.9,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 499,
+      "answer_tps": 157.0,
+      "battery_c": 37.5
+     },
+     {
+      "seconds": 500,
+      "answer_tps": 155.0,
+      "battery_c": 37.6
+     },
+     {
+      "seconds": 501,
+      "answer_tps": 161.0,
+      "battery_c": 37.6
+     },
+     {
+      "seconds": 502,
+      "answer_tps": 158.1,
+      "battery_c": 37.6
+     },
+     {
+      "seconds": 504,
+      "answer_tps": 156.1,
+      "battery_c": 37.6
+     },
+     {
+      "seconds": 505,
+      "answer_tps": 157.8,
+      "battery_c": 37.6
+     },
+     {
+      "seconds": 506,
+      "answer_tps": 158.3,
+      "battery_c": 37.6
+     },
+     {
+      "seconds": 507,
+      "answer_tps": 158.5,
+      "battery_c": 37.6
+     },
+     {
+      "seconds": 508,
+      "answer_tps": 155.2,
+      "battery_c": 37.6
+     },
+     {
+      "seconds": 509,
+      "answer_tps": 156.2,
+      "battery_c": 37.6
+     },
+     {
+      "seconds": 510,
+      "answer_tps": 158.7,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 511,
+      "answer_tps": 159.4,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 513,
+      "answer_tps": 159.7,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 514,
+      "answer_tps": 158.8,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 515,
+      "answer_tps": 159.3,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 516,
+      "answer_tps": 159.2,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 517,
+      "answer_tps": 158.2,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 518,
+      "answer_tps": 159.0,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 519,
+      "answer_tps": 162.5,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 521,
+      "answer_tps": 156.5,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 522,
+      "answer_tps": 158.2,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 523,
+      "answer_tps": 157.1,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 524,
+      "answer_tps": 163.0,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 525,
+      "answer_tps": 158.6,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 526,
+      "answer_tps": 159.8,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 527,
+      "answer_tps": 157.3,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 529,
+      "answer_tps": 159.1,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 530,
+      "answer_tps": 157.0,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 531,
+      "answer_tps": 160.9,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 532,
+      "answer_tps": 158.9,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 533,
+      "answer_tps": 153.2,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 534,
+      "answer_tps": 156.0,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 535,
+      "answer_tps": 157.6,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 536,
+      "answer_tps": 156.7,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 538,
+      "answer_tps": 165.5,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 539,
+      "answer_tps": 158.5,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 540,
+      "answer_tps": 158.2,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 541,
+      "answer_tps": 156.9,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 542,
+      "answer_tps": 157.4,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 543,
+      "answer_tps": 156.7,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 544,
+      "answer_tps": 155.1,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 546,
+      "answer_tps": 156.2,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 547,
+      "answer_tps": 156.4,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 548,
+      "answer_tps": 157.8,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 549,
+      "answer_tps": 157.5,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 550,
+      "answer_tps": 156.9,
+      "battery_c": 37.8
+     },
+     {
+      "seconds": 551,
+      "answer_tps": 156.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 552,
+      "answer_tps": 156.6,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 554,
+      "answer_tps": 156.3,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 555,
+      "answer_tps": 157.0,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 556,
+      "answer_tps": 155.2,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 557,
+      "answer_tps": 155.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 558,
+      "answer_tps": 155.9,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 559,
+      "answer_tps": 157.2,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 560,
+      "answer_tps": 156.0,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 562,
+      "answer_tps": 156.1,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 563,
+      "answer_tps": 156.4,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 564,
+      "answer_tps": 157.9,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 565,
+      "answer_tps": 176.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 566,
+      "answer_tps": 156.0,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 567,
+      "answer_tps": 156.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 568,
+      "answer_tps": 156.4,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 570,
+      "answer_tps": 156.6,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 571,
+      "answer_tps": 156.2,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 572,
+      "answer_tps": 156.5,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 573,
+      "answer_tps": 156.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 574,
+      "answer_tps": 156.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 575,
+      "answer_tps": 156.1,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 576,
+      "answer_tps": 155.4,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 578,
+      "answer_tps": 156.4,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 579,
+      "answer_tps": 156.6,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 580,
+      "answer_tps": 155.4,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 581,
+      "answer_tps": 155.2,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 582,
+      "answer_tps": 155.6,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 583,
+      "answer_tps": 159.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 584,
+      "answer_tps": 173.3,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 586,
+      "answer_tps": 156.4,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 587,
+      "answer_tps": 176.3,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 588,
+      "answer_tps": 155.2,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 589,
+      "answer_tps": 172.5,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 590,
+      "answer_tps": 162.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 591,
+      "answer_tps": 156.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 593,
+      "answer_tps": 154.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 594,
+      "answer_tps": 156.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 595,
+      "answer_tps": 156.1,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 596,
+      "answer_tps": 157.5,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 597,
+      "answer_tps": 157.3,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 598,
+      "answer_tps": 178.5,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 599,
+      "answer_tps": 157.1,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 601,
+      "answer_tps": 153.8,
+      "battery_c": 38.0
+     }
+    ]
+   }
+  },
+  "Q4_K_M": {
+   "file_mb": 253.1,
+   "prompt_tps": 886.8,
+   "answer_tps": 209.1,
+   "peak_memory_mb": 487,
+   "replies": [
+    {
+     "text": "I just adopted a tiny kitten",
+     "reply": "👶💖"
+    },
+    {
+     "text": "We missed the last train home",
+     "reply": "⏰💨"
+    },
+    {
+     "text": "Pizza night with my best friends",
+     "reply": "🍕💖🤝"
+    },
+    {
+     "text": "My phone battery died again",
+     "reply": "📱🔋📉"
+    },
+    {
+     "text": "Snow day, no school!",
+     "reply": "❄️☃️"
+    },
+    {
+     "text": "She said yes to the wedding",
+     "reply": "💍🎉🥳"
+    },
+    {
+     "text": "I have a job interview tomorrow",
+     "reply": "💼💼"
+    },
+    {
+     "text": "The baby finally fell asleep",
+     "reply": "👶😴"
+    },
+    {
+     "text": "Our flight got delayed by five hours",
+     "reply": "⏳💨"
+    },
+    {
+     "text": "Grandma's apple pie is the best",
+     "reply": "🥧🍎🥧"
+    },
+    {
+     "text": "I passed my driving test",
+     "reply": "✅🚗💨"
+    },
+    {
+     "text": "It rained on our picnic",
+     "reply": "🌧️🧺"
+    },
+    {
+     "text": "Learning to play the guitar",
+     "reply": "🎸🎶🎼"
+    },
+    {
+     "text": "The gym was packed this morning",
+     "reply": "💪🏋️"
+    },
+    {
+     "text": "We found a hidden beach",
+     "reply": "🤫🤫🤫"
+    },
+    {
+     "text": "I burned the toast",
+     "reply": "🔥🍞"
+    },
+    {
+     "text": "Movie marathon under a blanket",
+     "reply": "🍿🎬😴"
+    },
+    {
+     "text": "My team lost in the final minute",
+     "reply": "🤯⏳"
+    },
+    {
+     "text": "Planting tomatoes in the garden",
+     "reply": "🌱🍅"
+    },
+    {
+     "text": "Happy new year, everyone!",
+     "reply": "🎉🥳🥂"
+    }
+   ],
+   "heat": {
+    "cpu_build": "android_armv9.2_2",
+    "first_minute_tps": 170.2,
+    "last_minute_tps": 133.0,
+    "log": [
+     {
+      "seconds": 1,
+      "answer_tps": 197.9,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 2,
+      "answer_tps": 203.1,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 3,
+      "answer_tps": 203.8,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 4,
+      "answer_tps": 203.2,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 6,
+      "answer_tps": 196.7,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 7,
+      "answer_tps": 197.9,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 8,
+      "answer_tps": 197.6,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 9,
+      "answer_tps": 199.6,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 10,
+      "answer_tps": 197.9,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 11,
+      "answer_tps": 195.4,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 12,
+      "answer_tps": 195.2,
+      "battery_c": 33.4
+     },
+     {
+      "seconds": 13,
+      "answer_tps": 195.0,
+      "battery_c": 34.2
+     },
+     {
+      "seconds": 15,
+      "answer_tps": 196.1,
+      "battery_c": 34.2
+     },
+     {
+      "seconds": 16,
+      "answer_tps": 193.3,
+      "battery_c": 34.2
+     },
+     {
+      "seconds": 17,
+      "answer_tps": 191.8,
+      "battery_c": 34.2
+     },
+     {
+      "seconds": 18,
+      "answer_tps": 169.6,
+      "battery_c": 34.2
+     },
+     {
+      "seconds": 19,
+      "answer_tps": 169.6,
+      "battery_c": 34.2
+     },
+     {
+      "seconds": 20,
+      "answer_tps": 169.2,
+      "battery_c": 34.2
+     },
+     {
+      "seconds": 21,
+      "answer_tps": 168.7,
+      "battery_c": 34.2
+     },
+     {
+      "seconds": 23,
+      "answer_tps": 169.3,
+      "battery_c": 34.2
+     },
+     {
+      "seconds": 24,
+      "answer_tps": 163.4,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 25,
+      "answer_tps": 163.4,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 26,
+      "answer_tps": 163.3,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 27,
+      "answer_tps": 163.0,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 28,
+      "answer_tps": 163.9,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 29,
+      "answer_tps": 164.5,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 31,
+      "answer_tps": 165.6,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 32,
+      "answer_tps": 163.4,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 33,
+      "answer_tps": 163.8,
+      "battery_c": 35.0
+     },
+     {
+      "seconds": 34,
+      "answer_tps": 159.7,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 35,
+      "answer_tps": 160.6,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 36,
+      "answer_tps": 160.7,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 37,
+      "answer_tps": 161.1,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 39,
+      "answer_tps": 160.0,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 40,
+      "answer_tps": 158.8,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 41,
+      "answer_tps": 159.4,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 42,
+      "answer_tps": 156.7,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 43,
+      "answer_tps": 156.8,
+      "battery_c": 35.6
+     },
+     {
+      "seconds": 44,
+      "answer_tps": 157.7,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 45,
+      "answer_tps": 157.0,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 47,
+      "answer_tps": 157.5,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 48,
+      "answer_tps": 157.3,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 49,
+      "answer_tps": 158.0,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 50,
+      "answer_tps": 152.6,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 51,
+      "answer_tps": 153.3,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 52,
+      "answer_tps": 153.0,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 53,
+      "answer_tps": 150.1,
+      "battery_c": 36.0
+     },
+     {
+      "seconds": 55,
+      "answer_tps": 149.7,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 56,
+      "answer_tps": 151.7,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 57,
+      "answer_tps": 153.6,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 58,
+      "answer_tps": 153.6,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 59,
+      "answer_tps": 151.8,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 60,
+      "answer_tps": 147.2,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 61,
+      "answer_tps": 147.9,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 63,
+      "answer_tps": 147.9,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 64,
+      "answer_tps": 148.2,
+      "battery_c": 36.4
+     },
+     {
+      "seconds": 65,
+      "answer_tps": 145.7,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 66,
+      "answer_tps": 147.7,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 67,
+      "answer_tps": 146.6,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 68,
+      "answer_tps": 143.8,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 69,
+      "answer_tps": 143.2,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 71,
+      "answer_tps": 144.0,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 72,
+      "answer_tps": 143.8,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 73,
+      "answer_tps": 145.2,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 74,
+      "answer_tps": 145.1,
+      "battery_c": 36.6
+     },
+     {
+      "seconds": 75,
+      "answer_tps": 145.4,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 76,
+      "answer_tps": 143.4,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 77,
+      "answer_tps": 145.3,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 78,
+      "answer_tps": 144.3,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 80,
+      "answer_tps": 145.3,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 81,
+      "answer_tps": 145.0,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 82,
+      "answer_tps": 143.5,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 83,
+      "answer_tps": 143.1,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 84,
+      "answer_tps": 145.2,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 85,
+      "answer_tps": 144.0,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 86,
+      "answer_tps": 144.6,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 88,
+      "answer_tps": 145.0,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 89,
+      "answer_tps": 145.6,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 90,
+      "answer_tps": 144.5,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 91,
+      "answer_tps": 144.9,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 92,
+      "answer_tps": 143.5,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 93,
+      "answer_tps": 144.3,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 94,
+      "answer_tps": 143.3,
+      "battery_c": 36.7
+     },
+     {
+      "seconds": 96,
+      "answer_tps": 144.6,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 97,
+      "answer_tps": 143.5,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 98,
+      "answer_tps": 144.6,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 99,
+      "answer_tps": 145.3,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 100,
+      "answer_tps": 144.0,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 101,
+      "answer_tps": 142.6,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 102,
+      "answer_tps": 144.6,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 104,
+      "answer_tps": 144.7,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 105,
+      "answer_tps": 144.4,
+      "battery_c": 36.8
+     },
+     {
+      "seconds": 106,
+      "answer_tps": 138.7,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 107,
+      "answer_tps": 143.4,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 108,
+      "answer_tps": 142.9,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 109,
+      "answer_tps": 143.7,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 110,
+      "answer_tps": 145.1,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 112,
+      "answer_tps": 145.2,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 113,
+      "answer_tps": 144.9,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 114,
+      "answer_tps": 144.5,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 115,
+      "answer_tps": 144.9,
+      "battery_c": 36.9
+     },
+     {
+      "seconds": 116,
+      "answer_tps": 145.2,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 117,
+      "answer_tps": 143.5,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 119,
+      "answer_tps": 144.8,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 120,
+      "answer_tps": 144.1,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 121,
+      "answer_tps": 145.1,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 122,
+      "answer_tps": 145.0,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 123,
+      "answer_tps": 145.2,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 124,
+      "answer_tps": 143.7,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 125,
+      "answer_tps": 144.6,
+      "battery_c": 37.0
+     },
+     {
+      "seconds": 127,
+      "answer_tps": 144.4,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 128,
+      "answer_tps": 143.7,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 129,
+      "answer_tps": 145.5,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 130,
+      "answer_tps": 144.3,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 131,
+      "answer_tps": 145.3,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 132,
+      "answer_tps": 144.0,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 133,
+      "answer_tps": 143.3,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 134,
+      "answer_tps": 143.0,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 136,
+      "answer_tps": 144.2,
+      "battery_c": 37.1
+     },
+     {
+      "seconds": 137,
+      "answer_tps": 145.0,
+      "battery_c": 37.2
+     },
+     {
+      "seconds": 138,
+      "answer_tps": 145.0,
+      "battery_c": 37.2
+     },
+     {
+      "seconds": 139,
+      "answer_tps": 144.1,
+      "battery_c": 37.2
+     },
+     {
+      "seconds": 140,
+      "answer_tps": 144.3,
+      "battery_c": 37.2
+     },
+     {
+      "seconds": 141,
+      "answer_tps": 144.0,
+      "battery_c": 37.2
+     },
+     {
+      "seconds": 142,
+      "answer_tps": 145.2,
+      "battery_c": 37.2
+     },
+     {
+      "seconds": 144,
+      "answer_tps": 144.4,
+      "battery_c": 37.2
+     },
+     {
+      "seconds": 145,
+      "answer_tps": 144.9,
+      "battery_c": 37.2
+     },
+     {
+      "seconds": 146,
+      "answer_tps": 145.3,
+      "battery_c": 37.2
+     },
+     {
+      "seconds": 147,
+      "answer_tps": 145.0,
+      "battery_c": 37.3
+     },
+     {
+      "seconds": 148,
+      "answer_tps": 144.9,
+      "battery_c": 37.3
+     },
+     {
+      "seconds": 149,
+      "answer_tps": 143.5,
+      "battery_c": 37.3
+     },
+     {
+      "seconds": 150,
+      "answer_tps": 142.9,
+      "battery_c": 37.3
+     },
+     {
+      "seconds": 152,
+      "answer_tps": 144.4,
+      "battery_c": 37.3
+     },
+     {
+      "seconds": 153,
+      "answer_tps": 145.2,
+      "battery_c": 37.3
+     },
+     {
+      "seconds": 154,
+      "answer_tps": 143.4,
+      "battery_c": 37.3
+     },
+     {
+      "seconds": 155,
+      "answer_tps": 144.3,
+      "battery_c": 37.3
+     },
+     {
+      "seconds": 156,
+      "answer_tps": 145.0,
+      "battery_c": 37.3
+     },
+     {
+      "seconds": 157,
+      "answer_tps": 144.2,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 158,
+      "answer_tps": 136.2,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 160,
+      "answer_tps": 196.9,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 161,
+      "answer_tps": 194.0,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 162,
+      "answer_tps": 190.9,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 163,
+      "answer_tps": 132.6,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 164,
+      "answer_tps": 133.0,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 165,
+      "answer_tps": 140.3,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 166,
+      "answer_tps": 140.0,
+      "battery_c": 37.4
+     },
+     {
+      "seconds": 168,
+      "answer_tps": 140.6,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 169,
+      "answer_tps": 141.2,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 170,
+      "answer_tps": 139.5,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 171,
+      "answer_tps": 141.3,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 172,
+      "answer_tps": 139.5,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 173,
+      "answer_tps": 139.8,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 174,
+      "answer_tps": 139.9,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 176,
+      "answer_tps": 139.3,
+      "battery_c": 37.7
+     },
+     {
+      "seconds": 177,
+      "answer_tps": 139.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 178,
+      "answer_tps": 139.7,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 179,
+      "answer_tps": 138.3,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 180,
+      "answer_tps": 140.9,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 181,
+      "answer_tps": 140.4,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 183,
+      "answer_tps": 140.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 184,
+      "answer_tps": 140.5,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 185,
+      "answer_tps": 140.0,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 186,
+      "answer_tps": 141.3,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 187,
+      "answer_tps": 140.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 188,
+      "answer_tps": 140.9,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 189,
+      "answer_tps": 140.7,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 191,
+      "answer_tps": 141.2,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 192,
+      "answer_tps": 141.3,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 193,
+      "answer_tps": 141.1,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 194,
+      "answer_tps": 140.9,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 195,
+      "answer_tps": 140.8,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 196,
+      "answer_tps": 141.1,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 197,
+      "answer_tps": 140.9,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 199,
+      "answer_tps": 140.4,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 200,
+      "answer_tps": 140.7,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 201,
+      "answer_tps": 141.2,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 202,
+      "answer_tps": 141.4,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 203,
+      "answer_tps": 140.2,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 204,
+      "answer_tps": 140.7,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 205,
+      "answer_tps": 140.4,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 207,
+      "answer_tps": 139.5,
+      "battery_c": 37.9
+     },
+     {
+      "seconds": 208,
+      "answer_tps": 140.9,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 209,
+      "answer_tps": 141.2,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 210,
+      "answer_tps": 140.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 211,
+      "answer_tps": 138.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 212,
+      "answer_tps": 139.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 213,
+      "answer_tps": 141.0,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 215,
+      "answer_tps": 139.5,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 216,
+      "answer_tps": 140.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 217,
+      "answer_tps": 139.9,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 218,
+      "answer_tps": 140.6,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 219,
+      "answer_tps": 139.6,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 220,
+      "answer_tps": 140.7,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 221,
+      "answer_tps": 140.5,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 223,
+      "answer_tps": 140.2,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 224,
+      "answer_tps": 137.3,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 225,
+      "answer_tps": 136.8,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 226,
+      "answer_tps": 137.0,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 227,
+      "answer_tps": 136.9,
+      "battery_c": 38.0
+     },
+     {
+      "seconds": 228,
+      "answer_tps": 137.5,
+      "battery_c": 38.1
+     },
+     {
+      "seconds": 229,
+      "answer_tps": 136.4,
+      "battery_c": 38.1
+     },
+     {
+      "seconds": 231,
+      "answer_tps": 137.3,
+      "battery_c": 38.1
+     },
+     {
+      "seconds": 232,
+      "answer_tps": 136.8,
+      "battery_c": 38.1
+     },
+     {
+      "seconds": 233,
+      "answer_tps": 136.7,
+      "battery_c": 38.1
+     },
+     {
+      "seconds": 234,
+      "answer_tps": 137.0,
+      "battery_c": 38.1
+     },
+     {
+      "seconds": 235,
+      "answer_tps": 137.3,
+      "battery_c": 38.1
+     },
+     {
+      "seconds": 236,
+      "answer_tps": 137.7,
+      "battery_c": 38.1
+     },
+     {
+      "seconds": 237,
+      "answer_tps": 137.2,
+      "battery_c": 38.1
+     },
+     {
+      "seconds": 239,
+      "answer_tps": 136.9,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 240,
+      "answer_tps": 134.3,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 241,
+      "answer_tps": 137.1,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 242,
+      "answer_tps": 137.1,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 243,
+      "answer_tps": 137.7,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 244,
+      "answer_tps": 137.5,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 245,
+      "answer_tps": 136.4,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 247,
+      "answer_tps": 137.0,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 248,
+      "answer_tps": 137.3,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 249,
+      "answer_tps": 136.4,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 250,
+      "answer_tps": 137.9,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 251,
+      "answer_tps": 136.7,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 252,
+      "answer_tps": 133.0,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 253,
+      "answer_tps": 132.8,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 255,
+      "answer_tps": 133.1,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 256,
+      "answer_tps": 133.6,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 257,
+      "answer_tps": 132.3,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 258,
+      "answer_tps": 133.2,
+      "battery_c": 38.2
+     },
+     {
+      "seconds": 259,
+      "answer_tps": 132.3,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 260,
+      "answer_tps": 133.2,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 261,
+      "answer_tps": 133.8,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 263,
+      "answer_tps": 133.2,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 264,
+      "answer_tps": 133.8,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 265,
+      "answer_tps": 133.2,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 266,
+      "answer_tps": 132.2,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 267,
+      "answer_tps": 132.4,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 268,
+      "answer_tps": 132.0,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 269,
+      "answer_tps": 132.2,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 271,
+      "answer_tps": 132.8,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 272,
+      "answer_tps": 133.4,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 273,
+      "answer_tps": 133.2,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 274,
+      "answer_tps": 133.5,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 275,
+      "answer_tps": 133.5,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 276,
+      "answer_tps": 132.7,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 277,
+      "answer_tps": 132.7,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 279,
+      "answer_tps": 133.3,
+      "battery_c": 38.3
+     },
+     {
+      "seconds": 280,
+      "answer_tps": 132.8,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 281,
+      "answer_tps": 131.9,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 282,
+      "answer_tps": 132.7,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 283,
+      "answer_tps": 133.3,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 284,
+      "answer_tps": 133.7,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 285,
+      "answer_tps": 132.5,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 287,
+      "answer_tps": 133.0,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 288,
+      "answer_tps": 132.2,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 289,
+      "answer_tps": 133.5,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 290,
+      "answer_tps": 132.7,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 291,
+      "answer_tps": 130.9,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 292,
+      "answer_tps": 131.2,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 293,
+      "answer_tps": 132.3,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 295,
+      "answer_tps": 133.0,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 296,
+      "answer_tps": 133.1,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 297,
+      "answer_tps": 133.0,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 298,
+      "answer_tps": 133.5,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 299,
+      "answer_tps": 133.2,
+      "battery_c": 38.4
+     },
+     {
+      "seconds": 300,
+      "answer_tps": 132.9,
+      "battery_c": 38.5
+     },
+     {
+      "seconds": 301,
+      "answer_tps": 133.2,
+      "battery_c": 38.5
+     },
+     {
+      "seconds": 303,
+      "answer_tps": 133.2,
+      "battery_c": 38.5
+     },
+     {
+      "seconds": 304,
+      "answer_tps": 132.6,
+      "battery_c": 38.5
+     },
+     {
+      "seconds": 305,
+      "answer_tps": 133.6,
+      "battery_c": 38.5
+     },
+     {
+      "seconds": 306,
+      "answer_tps": 132.5,
+      "battery_c": 38.5
+     },
+     {
+      "seconds": 307,
+      "answer_tps": 133.3,
+      "battery_c": 38.5
+     },
+     {
+      "seconds": 308,
+      "answer_tps": 132.7,
+      "battery_c": 38.5
+     },
+     {
+      "seconds": 309,
+      "answer_tps": 132.9,
+      "battery_c": 38.5
+     },
+     {
+      "seconds": 311,
+      "answer_tps": 132.3,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 312,
+      "answer_tps": 131.9,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 313,
+      "answer_tps": 132.2,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 314,
+      "answer_tps": 133.4,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 315,
+      "answer_tps": 133.6,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 316,
+      "answer_tps": 133.3,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 317,
+      "answer_tps": 132.0,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 319,
+      "answer_tps": 132.9,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 320,
+      "answer_tps": 132.7,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 321,
+      "answer_tps": 132.3,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 322,
+      "answer_tps": 133.1,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 323,
+      "answer_tps": 133.1,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 324,
+      "answer_tps": 131.9,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 325,
+      "answer_tps": 133.5,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 327,
+      "answer_tps": 132.6,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 328,
+      "answer_tps": 133.4,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 329,
+      "answer_tps": 132.5,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 330,
+      "answer_tps": 131.7,
+      "battery_c": 38.6
+     },
+     {
+      "seconds": 331,
+      "answer_tps": 132.6,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 332,
+      "answer_tps": 133.0,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 334,
+      "answer_tps": 120.8,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 336,
+      "answer_tps": 131.5,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 337,
+      "answer_tps": 131.9,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 338,
+      "answer_tps": 132.8,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 339,
+      "answer_tps": 132.4,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 340,
+      "answer_tps": 132.0,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 341,
+      "answer_tps": 132.8,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 342,
+      "answer_tps": 132.8,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 344,
+      "answer_tps": 132.3,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 345,
+      "answer_tps": 133.1,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 346,
+      "answer_tps": 132.5,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 347,
+      "answer_tps": 133.1,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 348,
+      "answer_tps": 132.6,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 349,
+      "answer_tps": 133.4,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 350,
+      "answer_tps": 133.7,
+      "battery_c": 38.7
+     },
+     {
+      "seconds": 352,
+      "answer_tps": 130.2,
+      "battery_c": 38.8
+     },
+     {
+      "seconds": 353,
+      "answer_tps": 133.6,
+      "battery_c": 38.8
+     },
+     {
+      "seconds": 354,
+      "answer_tps": 132.9,
+      "battery_c": 38.8
+     },
+     {
+      "seconds": 355,
+      "answer_tps": 133.2,
+      "battery_c": 38.8
+     },
+     {
+      "seconds": 356,
+      "answer_tps": 133.2,
+      "battery_c": 38.8
+     },
+     {
+      "seconds": 357,
+      "answer_tps": 132.9,
+      "battery_c": 38.8
+     },
+     {
+      "seconds": 358,
+      "answer_tps": 129.6,
+      "battery_c": 38.8
+     },
+     {
+      "seconds": 360,
+      "answer_tps": 132.2,
+      "battery_c": 38.8
+     },
+     {
+      "seconds": 361,
+      "answer_tps": 133.2,
+      "battery_c": 38.8
+     },
+     {
+      "seconds": 362,
+      "answer_tps": 133.2,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 363,
+      "answer_tps": 132.6,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 364,
+      "answer_tps": 133.6,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 365,
+      "answer_tps": 133.2,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 366,
+      "answer_tps": 131.8,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 368,
+      "answer_tps": 132.6,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 369,
+      "answer_tps": 131.7,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 370,
+      "answer_tps": 131.6,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 371,
+      "answer_tps": 133.4,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 372,
+      "answer_tps": 131.8,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 373,
+      "answer_tps": 132.0,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 374,
+      "answer_tps": 131.9,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 376,
+      "answer_tps": 133.1,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 377,
+      "answer_tps": 132.2,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 378,
+      "answer_tps": 130.9,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 379,
+      "answer_tps": 132.8,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 380,
+      "answer_tps": 132.7,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 381,
+      "answer_tps": 133.0,
+      "battery_c": 38.9
+     },
+     {
+      "seconds": 382,
+      "answer_tps": 133.1,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 384,
+      "answer_tps": 131.5,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 385,
+      "answer_tps": 132.4,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 386,
+      "answer_tps": 132.7,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 387,
+      "answer_tps": 131.5,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 388,
+      "answer_tps": 132.6,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 389,
+      "answer_tps": 133.5,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 390,
+      "answer_tps": 132.1,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 392,
+      "answer_tps": 133.0,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 393,
+      "answer_tps": 131.8,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 394,
+      "answer_tps": 132.6,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 395,
+      "answer_tps": 132.8,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 396,
+      "answer_tps": 131.8,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 397,
+      "answer_tps": 132.6,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 399,
+      "answer_tps": 133.0,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 400,
+      "answer_tps": 132.0,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 401,
+      "answer_tps": 132.0,
+      "battery_c": 39.0
+     },
+     {
+      "seconds": 402,
+      "answer_tps": 131.0,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 403,
+      "answer_tps": 132.7,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 404,
+      "answer_tps": 131.6,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 406,
+      "answer_tps": 132.2,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 407,
+      "answer_tps": 132.9,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 408,
+      "answer_tps": 132.2,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 409,
+      "answer_tps": 132.6,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 410,
+      "answer_tps": 132.0,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 411,
+      "answer_tps": 133.0,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 413,
+      "answer_tps": 131.9,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 414,
+      "answer_tps": 132.7,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 415,
+      "answer_tps": 132.1,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 416,
+      "answer_tps": 132.4,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 417,
+      "answer_tps": 130.6,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 418,
+      "answer_tps": 132.6,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 420,
+      "answer_tps": 132.5,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 421,
+      "answer_tps": 132.0,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 422,
+      "answer_tps": 131.5,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 423,
+      "answer_tps": 132.0,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 424,
+      "answer_tps": 133.4,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 425,
+      "answer_tps": 133.2,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 426,
+      "answer_tps": 131.7,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 428,
+      "answer_tps": 133.1,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 429,
+      "answer_tps": 133.1,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 430,
+      "answer_tps": 133.6,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 431,
+      "answer_tps": 133.0,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 432,
+      "answer_tps": 131.5,
+      "battery_c": 39.1
+     },
+     {
+      "seconds": 433,
+      "answer_tps": 131.9,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 434,
+      "answer_tps": 132.0,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 436,
+      "answer_tps": 130.4,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 437,
+      "answer_tps": 132.2,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 438,
+      "answer_tps": 132.9,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 439,
+      "answer_tps": 133.0,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 440,
+      "answer_tps": 133.4,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 441,
+      "answer_tps": 132.3,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 442,
+      "answer_tps": 132.9,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 444,
+      "answer_tps": 132.6,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 445,
+      "answer_tps": 132.4,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 446,
+      "answer_tps": 132.0,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 447,
+      "answer_tps": 133.3,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 448,
+      "answer_tps": 132.8,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 449,
+      "answer_tps": 132.8,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 450,
+      "answer_tps": 132.3,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 452,
+      "answer_tps": 133.3,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 453,
+      "answer_tps": 132.8,
+      "battery_c": 39.2
+     },
+     {
+      "seconds": 454,
+      "answer_tps": 132.4,
+      "battery_c": 39.3
+     },
+     {
+      "seconds": 455,
+      "answer_tps": 133.6,
+      "battery_c": 39.3
+     },
+     {
+      "seconds": 456,
+      "answer_tps": 132.3,
+      "battery_c": 39.3
+     },
+     {
+      "seconds": 457,
+      "answer_tps": 133.0,
+      "battery_c": 39.3
+     },
+     {
+      "seconds": 458,
+      "answer_tps": 138.6,
+      "battery_c": 39.3
+     },
+     {
+      "seconds": 460,
+      "answer_tps": 197.5,
+      "battery_c": 39.3
+     },
+     {
+      "seconds": 461,
+      "answer_tps": 170.9,
+      "battery_c": 39.3
+     },
+     {
+      "seconds": 462,
+      "answer_tps": 150.5,
+      "battery_c": 39.3
+     },
+     {
+      "seconds": 463,
+      "answer_tps": 132.8,
+      "battery_c": 39.3
+     },
+     {
+      "seconds": 464,
+      "answer_tps": 132.2,
+      "battery_c": 39.4
+     },
+     {
+      "seconds": 465,
+      "answer_tps": 132.2,
+      "battery_c": 39.4
+     },
+     {
+      "seconds": 466,
+      "answer_tps": 132.6,
+      "battery_c": 39.4
+     },
+     {
+      "seconds": 468,
+      "answer_tps": 132.7,
+      "battery_c": 39.4
+     },
+     {
+      "seconds": 469,
+      "answer_tps": 130.0,
+      "battery_c": 39.4
+     },
+     {
+      "seconds": 470,
+      "answer_tps": 132.6,
+      "battery_c": 39.4
+     },
+     {
+      "seconds": 471,
+      "answer_tps": 133.0,
+      "battery_c": 39.4
+     },
+     {
+      "seconds": 472,
+      "answer_tps": 132.2,
+      "battery_c": 39.4
+     },
+     {
+      "seconds": 473,
+      "answer_tps": 133.4,
+      "battery_c": 39.4
+     },
+     {
+      "seconds": 474,
+      "answer_tps": 132.8,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 476,
+      "answer_tps": 132.7,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 477,
+      "answer_tps": 132.2,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 478,
+      "answer_tps": 131.3,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 479,
+      "answer_tps": 132.5,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 480,
+      "answer_tps": 132.5,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 481,
+      "answer_tps": 132.2,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 482,
+      "answer_tps": 132.9,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 484,
+      "answer_tps": 132.7,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 485,
+      "answer_tps": 124.3,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 486,
+      "answer_tps": 132.5,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 487,
+      "answer_tps": 132.7,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 488,
+      "answer_tps": 133.2,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 489,
+      "answer_tps": 133.0,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 490,
+      "answer_tps": 133.0,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 491,
+      "answer_tps": 132.3,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 493,
+      "answer_tps": 132.3,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 494,
+      "answer_tps": 132.5,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 495,
+      "answer_tps": 132.4,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 496,
+      "answer_tps": 131.5,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 497,
+      "answer_tps": 132.6,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 498,
+      "answer_tps": 133.4,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 499,
+      "answer_tps": 133.1,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 501,
+      "answer_tps": 132.7,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 502,
+      "answer_tps": 130.0,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 503,
+      "answer_tps": 133.0,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 504,
+      "answer_tps": 133.2,
+      "battery_c": 39.6
+     },
+     {
+      "seconds": 505,
+      "answer_tps": 132.7,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 506,
+      "answer_tps": 133.2,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 508,
+      "answer_tps": 132.9,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 509,
+      "answer_tps": 133.1,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 510,
+      "answer_tps": 133.5,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 511,
+      "answer_tps": 132.9,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 512,
+      "answer_tps": 133.0,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 513,
+      "answer_tps": 133.0,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 514,
+      "answer_tps": 132.0,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 515,
+      "answer_tps": 133.4,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 517,
+      "answer_tps": 133.0,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 518,
+      "answer_tps": 132.4,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 519,
+      "answer_tps": 133.4,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 520,
+      "answer_tps": 132.3,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 521,
+      "answer_tps": 132.1,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 522,
+      "answer_tps": 132.9,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 523,
+      "answer_tps": 132.8,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 525,
+      "answer_tps": 132.7,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 526,
+      "answer_tps": 134.2,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 527,
+      "answer_tps": 132.9,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 528,
+      "answer_tps": 133.6,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 529,
+      "answer_tps": 131.6,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 530,
+      "answer_tps": 133.1,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 531,
+      "answer_tps": 133.2,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 533,
+      "answer_tps": 133.1,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 534,
+      "answer_tps": 131.7,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 535,
+      "answer_tps": 131.5,
+      "battery_c": 39.7
+     },
+     {
+      "seconds": 536,
+      "answer_tps": 133.0,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 537,
+      "answer_tps": 134.2,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 538,
+      "answer_tps": 132.2,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 539,
+      "answer_tps": 132.7,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 541,
+      "answer_tps": 128.9,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 542,
+      "answer_tps": 132.7,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 543,
+      "answer_tps": 132.0,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 544,
+      "answer_tps": 132.1,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 545,
+      "answer_tps": 133.4,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 546,
+      "answer_tps": 134.1,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 547,
+      "answer_tps": 132.3,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 549,
+      "answer_tps": 132.6,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 550,
+      "answer_tps": 132.7,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 551,
+      "answer_tps": 132.7,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 552,
+      "answer_tps": 133.7,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 553,
+      "answer_tps": 132.7,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 554,
+      "answer_tps": 132.0,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 555,
+      "answer_tps": 130.8,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 557,
+      "answer_tps": 132.7,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 558,
+      "answer_tps": 133.5,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 559,
+      "answer_tps": 133.2,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 560,
+      "answer_tps": 132.8,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 561,
+      "answer_tps": 133.7,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 562,
+      "answer_tps": 133.2,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 563,
+      "answer_tps": 132.8,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 565,
+      "answer_tps": 131.0,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 566,
+      "answer_tps": 132.3,
+      "battery_c": 39.8
+     },
+     {
+      "seconds": 567,
+      "answer_tps": 133.0,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 568,
+      "answer_tps": 133.3,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 569,
+      "answer_tps": 132.0,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 570,
+      "answer_tps": 132.7,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 572,
+      "answer_tps": 115.4,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 574,
+      "answer_tps": 133.2,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 575,
+      "answer_tps": 126.2,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 576,
+      "answer_tps": 124.1,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 577,
+      "answer_tps": 126.4,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 578,
+      "answer_tps": 132.9,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 579,
+      "answer_tps": 124.5,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 580,
+      "answer_tps": 152.6,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 581,
+      "answer_tps": 157.9,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 583,
+      "answer_tps": 152.5,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 584,
+      "answer_tps": 132.7,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 585,
+      "answer_tps": 132.7,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 586,
+      "answer_tps": 132.6,
+      "battery_c": 39.9
+     },
+     {
+      "seconds": 587,
+      "answer_tps": 132.3,
+      "battery_c": 40.1
+     },
+     {
+      "seconds": 588,
+      "answer_tps": 132.8,
+      "battery_c": 40.1
+     },
+     {
+      "seconds": 589,
+      "answer_tps": 132.7,
+      "battery_c": 40.1
+     },
+     {
+      "seconds": 591,
+      "answer_tps": 132.1,
+      "battery_c": 40.1
+     },
+     {
+      "seconds": 592,
+      "answer_tps": 132.7,
+      "battery_c": 40.1
+     },
+     {
+      "seconds": 593,
+      "answer_tps": 132.2,
+      "battery_c": 40.1
+     },
+     {
+      "seconds": 594,
+      "answer_tps": 133.4,
+      "battery_c": 40.1
+     },
+     {
+      "seconds": 595,
+      "answer_tps": 132.1,
+      "battery_c": 40.1
+     },
+     {
+      "seconds": 596,
+      "answer_tps": 133.4,
+      "battery_c": 40.1
+     },
+     {
+      "seconds": 597,
+      "answer_tps": 133.7,
+      "battery_c": 40.2
+     },
+     {
+      "seconds": 599,
+      "answer_tps": 132.4,
+      "battery_c": 40.2
+     },
+     {
+      "seconds": 600,
+      "answer_tps": 132.7,
+      "battery_c": 40.2
+     },
+     {
+      "seconds": 601,
+      "answer_tps": 132.1,
+      "battery_c": 40.2
+     }
+    ]
+   }
+  }
+ },
+ "battery_c_at_start": 27.1,
+ "cpu_build": "android_armv8.6_1"
+}

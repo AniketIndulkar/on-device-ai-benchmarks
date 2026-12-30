@@ -1,0 +1,66 @@
+{
+  "resnet18.pt": {
+    "size_mb": 44.8,
+    "correct": 141,
+    "total": 153,
+    "accuracy_pct": 92.2,
+    "same_answer_as_pytorch": 153,
+    "max_logit_diff": 0.0
+  },
+  "resnet18_fp32.tflite": {
+    "size_mb": 44.7,
+    "correct": 141,
+    "total": 153,
+    "accuracy_pct": 92.2,
+    "same_answer_as_pytorch": 153,
+    "max_logit_diff": 0.0
+  },
+  "resnet18_int8_weights.tflite": {
+    "size_mb": 11.3,
+    "correct": 141,
+    "total": 153,
+    "accuracy_pct": 92.2,
+    "same_answer_as_pytorch": 153,
+    "max_logit_diff": 0.15437
+  },
+  "resnet18_int8.tflite": {
+    "size_mb": 11.3,
+    "correct": 140,
+    "total": 153,
+    "accuracy_pct": 91.5,
+    "same_answer_as_pytorch": 152,
+    "max_logit_diff": 5.48354
+  },
+  "resnet18_fp32.pte": {
+    "size_mb": 44.7,
+    "correct": 141,
+    "total": 153,
+    "accuracy_pct": 92.2,
+    "same_answer_as_pytorch": 153,
+    "max_logit_diff": 0.0
+  },
+  "resnet18_int8.pte": {
+    "size_mb": 11.3,
+    "correct": 141,
+    "total": 153,
+    "accuracy_pct": 92.2,
+    "same_answer_as_pytorch": 153,
+    "max_logit_diff": 1.42813
+  },
+  "resnet18_fp32.onnx": {
+    "size_mb": 44.8,
+    "correct": 141,
+    "total": 153,
+    "accuracy_pct": 92.2,
+    "same_answer_as_pytorch": 153,
+    "max_logit_diff": 0.0
+  },
+  "resnet18_int8.onnx": {
+    "size_mb": 11.3,
+    "correct": 140,
+    "total": 153,
+    "accuracy_pct": 91.5,
+    "same_answer_as_pytorch": 152,
+    "max_logit_diff": 1.42483
+  }
+}
